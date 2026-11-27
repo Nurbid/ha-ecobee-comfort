@@ -1,5 +1,7 @@
 # Ecobee Comfort Modes
 
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Nurbid&repository=ha-ecobee-comfort&category=integration)
+
 Companion to Home Assistant's official [Ecobee integration](https://www.home-assistant.io/integrations/ecobee/). It adds one select entity per thermostat. The options follow that thermostat's comfort settings, including custom ones, and the selected option follows the thermostat's current preset.
 
 This integration does not replace Ecobee and does not log in to Ecobee on its own.
@@ -8,7 +10,7 @@ Minimum Home Assistant version: 2026.11.0.
 
 ## Install
 
-In Settings > Marketplace, add this repository as a custom repository, then install **Ecobee Comfort Modes**:
+Use the badge above, or in Settings > Marketplace add this repository as a custom repository, then install **Ecobee Comfort Modes**:
 
 `https://github.com/Nurbid/ha-ecobee-comfort`
 
