@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ecobee Comfort Modes",
+        "description": "Choose an Ecobee thermostat. One select entity will list that thermostat's comfort settings and follow the active preset.",
+        "data": {
+          "climate_entity_id": "Thermostat"
+        }
+      }
+    },
+    "error": {
+      "not_ecobee": "Choose a thermostat from the official Ecobee integration."
+    },
+    "abort": {
+      "no_ecobee_climate": "No Ecobee thermostat was found. Set up the official Ecobee integration first.",
+      "already_configured": "This thermostat is already configured."
+    }
+  }
+}

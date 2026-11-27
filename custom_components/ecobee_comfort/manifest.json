@@ -1,0 +1,12 @@
+{
+  "domain": "ecobee_comfort",
+  "name": "Ecobee Comfort Modes",
+  "after_dependencies": ["ecobee"],
+  "codeowners": ["@Nurbid"],
+  "config_flow": true,
+  "documentation": "https://github.com/Nurbid/ha-ecobee-comfort",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/Nurbid/ha-ecobee-comfort/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
